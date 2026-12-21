@@ -1,0 +1,11 @@
+nohup: ignoring input
+SPEED DONE
+tool                     seconds
+qemu_plain               0.08
+qemu_insn                1.00
+qemu_cache               3.49
+gem5_AtomicSimpleCPU     105.48
+gem5_TimingSimpleCPU     181.27
+gem5_MinorCPU            741.04
+gem5_O3CPU               678.93
+qemu_insn_jacobi2d_full  8.99
