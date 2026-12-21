@@ -1,0 +1,7 @@
+*.log
+myprog_arm*
+hello_arm
+*trace*
+config.dot*
+citations.bib
+fs/
