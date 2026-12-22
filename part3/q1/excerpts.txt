@@ -1,0 +1,20 @@
+### (1) __tunables_init (0x4142d4): εκτελέσεις εισόδου
+QEMU με env:    1   gem5: 1
+0, 0x4142d4, 0xa9bd7bfd, "stp x29, x30, [sp, #-0x30]!", store, 0x78ccc61fde50
+0, 0x4142d8, 0xb00003e1, "adrp x1, #0x491000"
+0, 0x4142dc, 0x910003fd, "mov x29, sp"
+
+### (2) vDSO: _dl_lookup_symbol_x (0x436900)
+QEMU χωρίς env: 3   gem5: 0
+0, 0x436900, 0xd10403ff, "sub sp, sp, #0x100"
+0, 0x436904, 0xa9027bfd, "stp x29, x30, [sp, #0x20]", store, 0x7af5821fec00
+0, 0x436908, 0x910083fd, "add x29, sp, #0x20"
+0, 0x43690c, 0xa90353f3, "stp x19, x20, [sp, #0x30]", store, 0x7af5821fec10
+
+### (3) IFUNC: strlen
+QEMU: __strlen_generic (0x410140) x21, __strlen_asimd (0x410000) x0
+gem5: __strlen_generic x0, __strlen_asimd x20
+0, 0x410140, 0xd503201f, "nop "
+0, 0x410140, 0xd503201f, "nop "
+ 736000: system.cpu: 0x410000    :   nop                      : 
+ 768000: system.cpu: 0x410000    :   nop                      : 

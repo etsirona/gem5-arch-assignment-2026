@@ -5,3 +5,4 @@ hello_arm
 config.dot*
 citations.bib
 fs/
+qemu_exec_*.txt
